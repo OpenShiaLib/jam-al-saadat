@@ -1,0 +1,20 @@
+slug: jam-al-saadat
+source_id: 9019
+source_key: "9019-ar-jame"
+title:
+  original: "جامع السعادات"
+  en: "Jam al-Saadat"
+author:
+  original: "ملا محمد مهدی نراقی"
+language: "ar"
+volume_count: 3
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
