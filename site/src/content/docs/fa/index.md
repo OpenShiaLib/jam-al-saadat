@@ -1,10 +1,14 @@
 ---
 title: "jam-al-saadat"
 description: "این زبان هنوز ترجمه نشده است."
+template: splash
+hero:
+  title: "jam-al-saadat"
+  tagline: "این زبان هنوز ترجمه نشده است."
 ---
 # jam-al-saadat
 
 > **این زبان هنوز ترجمه نشده است.**
 >
-> [خواندن متن اصلی](/ar/)
+> [خواندن متن اصلی](../ar/)
 
