@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "ملا محمد مهدی نراقی",
-  "volumes": 3
+  "volumes": 3,
+  "exports": "single"
 }
